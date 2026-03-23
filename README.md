@@ -20,12 +20,13 @@ Wearable rehabilitation system integrating multi-sensor data acquisition and rea
 ---
 
 ### Autonomous LIDAR-Guided Balloon Targeting Rover
-Autonomous robotic system combining LIDAR navigation and vision-based targeting.
+Autonomous robotic system combining LIDAR navigation and vision-based target tracking.
 
 - Implemented LIDAR-based obstacle avoidance using real-time scan data  
-- Developed PID-controlled pan-tilt system for real-time target tracking  
-- Integrated motor drivers, encoders, and sensors in a modular control system  
-- Designed logic for laser activation based on target confirmation  
+- Developed computer vision pipeline for color-based target detection and tracking  
+- Converted camera pixel offset into angular corrections using a PID-controlled pan-tilt system  
+- Integrated motor drivers, encoders, LIDAR, and vision system in a modular control architecture  
+- Designed logic for laser activation based on confirmed visual target tracking  
 
 ---
 
