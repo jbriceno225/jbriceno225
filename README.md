@@ -8,43 +8,44 @@ Experience in real-time embedded control, sensor integration, and electromechani
 
 ## 🔧 Projects
 
-### PD Line Following Robot
-Arduino-based differential-drive robot using a 3-sensor IR array and PD control for smooth real-time path tracking.
-
-- Implemented real-time feedback control using PD tuning  
-- Derived system transfer function for modeling and analysis  
-- Designed custom CAD mount for IR sensor alignment  
-- Integrated motor driver and sensor system for stable path tracking  
-
----
-
-### Elevator Energy Recovery System (KLEEMANN Project)
-Conceptual design and analysis of kinetic energy recovery systems (KERS) for traction elevators in collaboration with industry.
-
-- Modeled electromagnetic coil-magnet system using Faraday’s Law  
-- Evaluated flywheel vs. coil-magnet energy recovery approaches  
-- Estimated ~1350 W power output per coil at 1 m/s elevator speed  
-- Presented engineering recommendations to KLEEMANN R&D and responded to technical feedback :contentReference[oaicite:0]{index=0}  
-
----
-
 ### Smart Rehabilitation Glove (Capstone)
 Wearable rehabilitation system integrating multi-sensor data acquisition and real-time visualization.
 
 - Leading mechanical design of glove with flex sensors and IMUs  
-- Developed ESP32-based sensor acquisition system  
-- Designed Raspberry Pi GUI for real-time data visualization  
-- Created 3D-printed enclosures for ergonomic sensor placement :contentReference[oaicite:1]{index=1}  
+- Architecting ESP32-based multi-sensor acquisition system  
+- Developing Raspberry Pi GUI for real-time joint angle and pulse data visualization  
+- Designed 3D-printed enclosures for ergonomic sensor placement and repeatability  
+- Performed calibration testing to correlate sensor outputs with joint motion  
 
 ---
 
-### Autonomous LIDAR-Guided Rover
+### Autonomous LIDAR-Guided Balloon Targeting Rover
 Autonomous robotic system combining LIDAR navigation and vision-based targeting.
 
 - Implemented LIDAR-based obstacle avoidance using real-time scan data  
-- Developed PID-controlled pan-tilt system for target tracking  
-- Integrated sensors, motor drivers, and control logic in Python  
-- Enabled autonomous navigation and target engagement:contentReference[oaicite:2]{index=2}  
+- Developed PID-controlled pan-tilt system for real-time target tracking  
+- Integrated motor drivers, encoders, and sensors in a modular control system  
+- Designed logic for laser activation based on target confirmation  
+
+---
+
+### PD Line Following Robot
+Arduino-based differential-drive robot using a 3-sensor IR array and PD control for smooth real-time path tracking.
+
+- Implemented real-time PD feedback control for stable tracking  
+- Derived system transfer function for modeling and tuning  
+- Designed CAD mount for IR sensor alignment  
+- Integrated motor driver and sensor system for consistent performance  
+
+---
+
+### Elevator Energy Recovery System (KLEEMANN Project)
+Conceptual design and analysis of kinetic energy recovery systems (KERS) for traction elevators.
+
+- Modeled electromagnetic coil-magnet system using Faraday’s Law  
+- Evaluated multiple energy recovery approaches (flywheel vs. coil-magnet)  
+- Estimated system performance and feasibility (~1350 W output per coil)  
+- Presented engineering recommendations to KLEEMANN R&D  
 
 ---
 
