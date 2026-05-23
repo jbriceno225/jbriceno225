@@ -1,71 +1,94 @@
 # Javier Briceno Rodriguez
 
-Multidisciplinary Engineering Technology student at Texas A&M University (Mechatronics concentration) focused on robotics, embedded systems, and automation.
+**Mechatronics Engineering Technology | Robotics | Embedded Systems | Automation**
 
-Experience in real-time embedded control, sensor integration, and electromechanical system design, with hands-on work in microcontroller-based systems and system-level engineering projects.
+I build integrated mechatronic systems that combine sensors, embedded control, mechanical design, data acquisition, and real-world testing. My project work focuses on robotics, automation, controls, and electromechanical systems.
 
----
-
-## 🔧 Projects
-
-### Smart Rehabilitation Glove (Capstone)
-Wearable rehabilitation system integrating multi-sensor data acquisition and real-time visualization.
-
-- Leading mechanical design of glove with flex sensors and IMUs  
-- Architecting ESP32-based multi-sensor acquisition system  
-- Developing Raspberry Pi GUI for real-time joint angle and pulse data visualization  
-- Designed 3D-printed enclosures for ergonomic sensor placement and repeatability  
-- Performed calibration testing to correlate sensor outputs with joint motion  
+- B.S. Mechatronics Engineering Technology, Texas A&M University
+- M.S. Engineering Technology coursework in progress
+- Interests: robotics, controls, automation, embedded systems, manufacturing/test engineering
+- LinkedIn: [javierbricenorodriguez](https://linkedin.com/in/javierbricenorodriguez)
 
 ---
 
-### Autonomous LIDAR-Guided Balloon Targeting Rover
-Autonomous robotic system combining LIDAR navigation and vision-based target tracking.
+## Featured Projects
 
-- Implemented LIDAR-based obstacle avoidance using real-time scan data  
-- Developed computer vision pipeline for color-based target detection and tracking  
-- Converted camera pixel offset into angular corrections using a PID-controlled pan-tilt system  
-- Integrated motor drivers, encoders, LIDAR, and vision system in a modular control architecture  
-- Designed logic for laser activation based on confirmed visual target tracking  
+### [Autonomous LIDAR-Guided Balloon Targeting Rover](https://github.com/jbriceno225/lidar-balloon-targeting-rover)
+Autonomous robotic platform integrating LIDAR navigation, computer vision, PID control, and a pan-tilt target-tracking system.
 
----
+**Highlights**
+- Implemented LIDAR-based obstacle avoidance using real-time scan data.
+- Built an OpenCV color-detection pipeline for target tracking.
+- Converted camera pixel error into PID-controlled pan/tilt corrections.
+- Integrated motor drivers, encoders, LIDAR, camera, and servo actuation into a modular robotic system.
 
-### PD Line Following Robot
-Arduino-based differential-drive robot using a 3-sensor IR array and PD control for smooth real-time path tracking.
-
-- Implemented real-time PD feedback control for stable tracking  
-- Derived system transfer function for modeling and tuning  
-- Designed CAD mount for IR sensor alignment  
-- Integrated motor driver and sensor system for consistent performance  
+**Tools:** Python, OpenCV, LIDAR, PID control, motor drivers, encoders, servo control
 
 ---
 
-### Elevator Energy Recovery System (KLEEMANN Project)
-Conceptual design and analysis of kinetic energy recovery systems (KERS) for traction elevators.
+### Smart Rehabilitation Glove *(Capstone — repository coming soon)*
+Wearable rehabilitation device integrating flex sensors, IMUs, pulse sensing, embedded acquisition, and real-time visualization.
 
-- Modeled electromagnetic coil-magnet system using Faraday’s Law  
-- Evaluated multiple energy recovery approaches (flywheel vs. coil-magnet)  
-- Estimated system performance and feasibility (~1350 W output per coil)  
-- Presented engineering recommendations to KLEEMANN R&D  
+**Highlights**
+- Leading mechanical design for sensor placement, ergonomics, and repeatability.
+- Architecting ESP32-based multi-sensor data acquisition.
+- Developing Raspberry Pi GUI concepts for joint-angle and pulse visualization.
+- Performing calibration testing to map sensor outputs to physical motion.
+
+**Tools:** ESP32, Raspberry Pi, sensors, CAD, 3D printing, embedded systems, GUI design
 
 ---
 
-## 🛠️ Skills
+### [PD Line Following Robot](https://github.com/jbriceno225/pd-line-following-robot)
+Arduino-based differential-drive robot using IR sensors and PD control for stable real-time path tracking.
+
+**Highlights**
+- Implemented real-time feedback control for steering correction.
+- Tuned PD gains to reduce oscillation and improve response.
+- Derived a system transfer function to support controller design.
+- Designed a CAD mount for consistent IR sensor alignment.
+
+**Tools:** Arduino, C/C++, PD control, IR sensors, motor driver, CAD
+
+---
+
+### [Elevator Energy Recovery System](https://github.com/jbriceno225/elevator-energy-recovery-system)
+Conceptual engineering design and analysis of kinetic energy recovery systems for traction elevators in collaboration with KLEEMANN.
+
+**Highlights**
+- Modeled coil-magnet energy recovery using Faraday’s Law.
+- Compared multiple KERS design concepts and tradeoffs.
+- Evaluated lifecycle and sustainability strategies for elevator systems.
+- Presented engineering recommendations to industry R&D stakeholders.
+
+**Tools:** engineering analysis, system design, sustainability, energy recovery, technical presentation
+
+---
+
+### [Embedded System Vault Design](https://github.com/jbriceno225/embedded-system-vault-design)
+MSP430-based secure vault architecture using RFID authentication, LCD feedback, and PWM servo actuation.
+
+**Highlights**
+- Designed embedded architecture using SPI, I2C, and PWM interfaces.
+- Defined subsystem roles for authentication, user feedback, and actuation.
+- Created system-level block diagrams and design documentation.
+
+**Tools:** MSP430, RFID, SPI, I2C, PWM, embedded systems, system architecture
+
+---
+
+## Technical Skills
 
 **Programming:** Python, C/C++, Assembly  
-**Embedded Systems:** STM32, ESP32, MSP430, UART, I2C, SPI, FreeRTOS  
-**Controls:** PID, ROS2, MATLAB, Simulink  
-**Sensors:** LIDAR, IMUs, encoders  
-**Hardware:** Raspberry Pi, motor drivers, analog circuits, 3D printing  
-**CAD:** Fusion 360, SolidWorks  
+**Embedded Systems:** ESP32, MSP430, STM32, Raspberry Pi, UART, I2C, SPI, PWM, FreeRTOS  
+**Robotics & Controls:** PID/PD control, mobile robotics, LIDAR, encoders, IMUs, ROS2, MATLAB, Simulink  
+**Hardware & Test:** sensor integration, data acquisition, motor drivers, analog circuits, troubleshooting, calibration  
+**Mechanical/CAD:** SolidWorks, Fusion 360, 3D printing, fixture/enclosure design  
 
 ---
 
-## 🎯 Interests
-Robotics, automation, embedded systems, and building real-world engineering systems that integrate hardware and software.
+## Current Focus
 
----
-
-## 📫 Contact
-- Email: javier.briceno225@gmail.com  
-- LinkedIn: https://linkedin.com/in/javierbricenorodriguez
+- Building stronger evidence for robotics, automation, and test engineering roles.
+- Expanding PLC/HMI and industrial automation skills.
+- Documenting projects with clear architecture, results, and reproducible setup notes.
