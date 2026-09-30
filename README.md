@@ -4,8 +4,8 @@
 
 I build integrated mechatronic systems that combine sensors, embedded control, mechanical design, data acquisition, and real-world testing. My project work focuses on robotics, automation, controls, and electromechanical systems.
 
-- B.S. Mechatronics Engineering Technology, Texas A&M University
-- MSET thesis student, Texas A&M University — expected Fall 2026
+- B.S. Mechatronics Engineering Technology, Texas A&M University — Spring 2026
+- MSET thesis student, Texas A&M University — expected Fall 2027
 - Interests: robotics, controls, automation, embedded systems, manufacturing/test engineering
 - LinkedIn: [javierbricenorodriguez](https://linkedin.com/in/javierbricenorodriguez)
 
